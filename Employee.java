@@ -1,4 +1,12 @@
 public class Employee {
-    private int annualLeaveRequest;
+    private int annualLeave;
     private boolean hasApproval;
+
+
+
+
+
+    public void AnnualLeaveRequest() {
+
+    }
 }
